@@ -62,4 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SuryaPratapSingh2611/LeetCode-Submission26/tree/master/0020-valid-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/SuryaPratapSingh2611/LeetCode-Submission26/tree/master/0024-swap-nodes-in-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/SuryaPratapSingh2611/LeetCode-Submission26/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
